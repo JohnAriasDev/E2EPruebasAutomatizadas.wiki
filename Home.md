@@ -1,11 +1,12 @@
 # Entrega Final
 ## Estrategia de pruebas
-[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/dc_perezc1_uniandes_edu_co/EaAec1BJ-xNOsxYgglySry4BXvM2YBcEmsOfaIrfuzjMJg?e=gLPHGo)
+* [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/dc_perezc1_uniandes_edu_co/EaAec1BJ-xNOsxYgglySry4BXvM2YBcEmsOfaIrfuzjMJg?e=gLPHGo)
+* [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/dc_perezc1_uniandes_edu_co/EdkcGQXMwfZArd6PozoLjp4BiVjgTNfpMR2ElwKsO1dkTw?e=Hd9M51)
 
 ## Pruebas
 
 ### Pruebas Exploratorias
-[Reporte Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/dc_perezc1_uniandes_edu_co/ESmvZZPwrX5NmiDB1T3LdNMBu8CL5GVLw3PI49x6R-SKnA?e=bc70gb)
+* [Reporte Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/dc_perezc1_uniandes_edu_co/ESmvZZPwrX5NmiDB1T3LdNMBu8CL5GVLw3PI49x6R-SKnA?e=bc70gb)
 
 ### Cypress E2E
 * clone el proyecto o descargue el .zip
