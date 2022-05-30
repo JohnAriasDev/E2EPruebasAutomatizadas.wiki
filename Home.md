@@ -39,6 +39,7 @@ Una vez realizado el proceso en el proyecto generará una carpeta "results" dond
 ### Ripuppet
 * Correr las pruebas con node 12.22.12
 * Versión de ghost 4.48
+* cambiar los valores email(ember7) y password(ember9) del archivo Final/Reconocimiento/RIPuppetCoursera-main/config.json con los datos que se registro en ghost
 * Ir a la carpeta Entrega Final/Reconocimiento/RIPuppetCoursera-main
 * Correr el comando ```npm install``` para instalar dependencias
 * Luego de que termine el paso anterior correr comando ```node index.js```
